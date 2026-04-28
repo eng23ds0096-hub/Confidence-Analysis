@@ -1,0 +1,15 @@
+streamlit
+torch
+torchvision
+timm
+facenet-pytorch
+albumentations
+librosa
+resampy
+xgboost
+joblib
+scikit-learn
+opencv-python
+pandas
+imageio-ffmpeg
+
